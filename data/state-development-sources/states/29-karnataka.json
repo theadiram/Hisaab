@@ -1,0 +1,45 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "29",
+  "name": "Karnataka",
+  "nextAction": "Review regional-programme subset and broader AFS heads; preserve department/statement overlap; extract remaining saved demands and obtain FY2025–26 detail.",
+  "sources": [
+    {
+      "id": "cag-monthly-29",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Karnataka monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=76"
+    },
+    {
+      "id": "ka-finance",
+      "kind": "budget_index",
+      "label": "Karnataka Finance Department budget document discovery",
+      "url": "https://finance.karnataka.gov.in/"
+    },
+    {
+      "id": "ka-budget-legislature",
+      "kind": "budget_context",
+      "label": "Official legislature proceedings including Budget 2026–27",
+      "url": "https://kla.kar.nic.in/council/houseproceedings/158/debates06032026.pdf"
+    },
+    {
+      "id": "state-procurement-29",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://eproc.karnataka.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "ka-budget-volumes-observed-2026",
+      "kind": "budget_index",
+      "label": "Observed official FY2026–27 budget volume listing",
+      "url": "https://finance.karnataka.gov.in/192/budget-volumes-2026-27/en",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "maxLinkedReports": 20,
+      "linkedReportOffset": 20
+    }
+  ]
+}

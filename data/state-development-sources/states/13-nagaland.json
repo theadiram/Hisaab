@@ -1,0 +1,70 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "13",
+  "name": "Nagaland",
+  "nextAction": "Expand AFS major heads into schemes and demands; review scanned introduction/summary sources and reported-expenditure scope.",
+  "sources": [
+    {
+      "id": "cag-monthly-13",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Nagaland monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=83"
+    },
+    {
+      "id": "nagaland-finance",
+      "kind": "budget_index",
+      "label": "Nagaland official finance budget portal",
+      "url": "https://finance.nagaland.gov.in/"
+    },
+    {
+      "id": "nagaland-gender-2026",
+      "kind": "budget",
+      "label": "Nagaland Gender Budget Statement 2026–27; subset not an extra total",
+      "url": "https://finance.nagaland.gov.in/Content/Files/8F0ED51A-779B-46E3-8976-60D2F8E037F3.pdf"
+    },
+    {
+      "id": "nagaland-budget-announcement",
+      "kind": "budget_context",
+      "label": "Official Budget 2026–27 announcement and departmental outcome scope",
+      "url": "https://ipr.nagaland.gov.in/node/20107"
+    },
+    {
+      "id": "state-procurement-13",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://nagalandtenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "nagaland-budget-official-index",
+      "kind": "budget_index",
+      "label": "Dedicated official 2026–27 budget document listing",
+      "url": "https://finance.nagaland.gov.in/subpage.aspx?Sel=3",
+      "maxLinkedReports": 8,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "nagaland-afs-2026",
+      "kind": "budget",
+      "label": "Annual Financial Statement 2026–27; 2025–26 original/revised comparators",
+      "url": "https://finance.nagaland.gov.in/Content/Files/0A27EEA8-38BD-4791-B45B-C7D76CE4FE11.pdf",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "nagaland-introduction-2026",
+      "kind": "budget",
+      "label": "Official budget introduction 2026–27",
+      "url": "https://finance.nagaland.gov.in/Content/Files/0A82401D-C139-458C-BE32-35B07CB03620.pdf",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

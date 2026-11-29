@@ -1,0 +1,135 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "30",
+  "name": "Goa",
+  "nextAction": "Review 1,585 budget fiscal candidates, including 1,077 major-head entries reconciled against 103 demand-section controls. Extract programme/account paths from the four preserved detailed FY2025–26/FY2026–27 Vol-II/III books (1,420 indexed pages); resolve AFS/demand overlap, distinguish maintenance and administration, and obtain current-window expenditure and project/bill links.",
+  "sources": [
+    {
+      "id": "goa-budget-index",
+      "kind": "budget_index",
+      "label": "Goa Budget official 2026–27 documents",
+      "url": "https://goabudget.gov.in/"
+    },
+    {
+      "id": "goa-budget-summary-2026",
+      "kind": "budget",
+      "label": "All demands summary 2026–27 (source lakh)",
+      "url": "https://goabudget.gov.in/assets/documents/2026-27/Vol-I/Summary_Vol-I.pdf"
+    },
+    {
+      "id": "goa-programme-expenditure",
+      "kind": "programme_expenditure",
+      "label": "Gender Budget 2026–27 with expenditure till February 2026; gender-attributed scope",
+      "url": "https://goabudget.gov.in/assets/documents/2026-27/GenderBudget202627.pdf"
+    },
+    {
+      "id": "goa-monthly-index",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Goa accounts availability and monthly indicators",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=70"
+    },
+    {
+      "id": "state-procurement-30",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://eprocure.goa.gov.in/nicgep/app",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "goa-budget-alternative",
+      "kind": "budget_index",
+      "label": "Official Goa government budget host as an alternative to timed-out goabudget.gov.in",
+      "url": "https://budget.goa.gov.in/Goabudget/",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "goa-performance-2025",
+      "kind": "department_budget",
+      "label": "Planning Statistics and Evaluation Performance Budget 2025–26",
+      "url": "https://dpse.goa.gov.in/Performance-Budget-2025-26.pdf",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "goa-afs-observed-2026",
+      "kind": "budget",
+      "label": "Official Goa Annual Financial Statement FY2026–27",
+      "url": "https://goabudget.gov.in/assets/documents/2026-27/AFS/AFS.pdf",
+      "contextUrl": "https://goabudget.gov.in/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "goa-revenue-afs-observed-2026",
+      "kind": "budget",
+      "label": "Official Goa AFS Revenue Account Disbursements FY2026–27",
+      "url": "https://goabudget.gov.in/assets/documents/2026-27/AFS/AFS_RAD.pdf",
+      "contextUrl": "https://datalibertarian.in/sources"
+    },
+    {
+      "id": "goa-demands-observed-2026",
+      "kind": "budget",
+      "label": "Official Goa Demands Volume I FY2026–27",
+      "url": "https://goabudget.gov.in/assets/documents/2026-27/Vol-I/Vol-I.pdf",
+      "contextUrl": "https://datalibertarian.in/sources"
+    },
+    {
+      "id": "goa-demands-volume-i-full-alt-host-2026",
+      "kind": "budget",
+      "label": "Full Demands for Grants Volume I FY2026–27 (official alternate Goa Budget host)",
+      "url": "https://budget.goa.gov.in/Goabudget/assets/documents/2026-27/Vol-I/Vol-I.pdf",
+      "contextUrl": "https://budget.goa.gov.in/Goabudget/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "goa-detailed-volume-ii-2025-26",
+      "kind": "department_budget",
+      "label": "Goa detailed Demands Volume II FY2025-26 (official observed link)",
+      "url": "https://budget.goa.gov.in/Goabudget/assets/documents/2025-26/Vol-II/Vol-II.pdf",
+      "contextUrl": "https://budget.goa.gov.in/Goabudget/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "goa-detailed-volume-iii-2025-26",
+      "kind": "department_budget",
+      "label": "Goa detailed Demands Volume III FY2025-26 (official observed link)",
+      "url": "https://budget.goa.gov.in/Goabudget/assets/documents/2025-26/Vol-III/Vol-III.pdf",
+      "contextUrl": "https://budget.goa.gov.in/Goabudget/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "goa-detailed-volume-ii-2026-27",
+      "kind": "department_budget",
+      "label": "Goa detailed Demands Volume II FY2026-27 (official observed link)",
+      "url": "https://budget.goa.gov.in/Goabudget/assets/documents/2026-27/Vol-II/Vol-II.pdf",
+      "contextUrl": "https://budget.goa.gov.in/Goabudget/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "goa-detailed-volume-iii-2026-27",
+      "kind": "department_budget",
+      "label": "Goa detailed Demands Volume III FY2026-27 (official observed link)",
+      "url": "https://budget.goa.gov.in/Goabudget/assets/documents/2026-27/Vol-III/Vol-III.pdf",
+      "contextUrl": "https://budget.goa.gov.in/Goabudget/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

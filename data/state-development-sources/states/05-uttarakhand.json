@@ -1,0 +1,28 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "5",
+  "name": "Uttarakhand",
+  "nextAction": "Expand beyond 31 grant totals into scanned major/programme heads; read monthly actuals and keep debt/administration outside development totals.",
+  "sources": [
+    {
+      "id": "cag-monthly-5",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Uttarakhand monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=91"
+    },
+    {
+      "id": "uk-budget-index",
+      "kind": "budget_index",
+      "label": "Official Uttarakhand Budget Directorate 2026–27 volumes",
+      "url": "https://budget.uk.gov.in/budget-2026-27/",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "state-procurement-5",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://uktenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

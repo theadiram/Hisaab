@@ -1,0 +1,35 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "6",
+  "name": "Haryana",
+  "nextAction": "Review programme/subhead totals extracted from all 1,999 demand-book pages; recover full wrapped titles/accounting paths and distinguish salary/pension/maintenance transfers from development and utilisation.",
+  "sources": [
+    {
+      "id": "haryana-budget-2026",
+      "kind": "budget_index",
+      "label": "Haryana Budget 2026–27 official documents",
+      "url": "https://finhry.gov.in/budget-2026-27/",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "haryana-budget-glance",
+      "kind": "budget",
+      "label": "Haryana Budget at a Glance 2026–27",
+      "url": "https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/03/202603201709480455.pdf",
+      "contextUrl": "https://finhry.gov.in/budget-2026-27/"
+    },
+    {
+      "id": "haryana-monthly",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Haryana monthly expenditure",
+      "url": "https://cag.gov.in/ae/haryana/en/state-accounts-report?defuat_account_report_type=360"
+    },
+    {
+      "id": "state-procurement-6",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://etenders.hry.nic.in/nicgep/app",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

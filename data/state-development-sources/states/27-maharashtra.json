@@ -1,0 +1,75 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "27",
+  "name": "Maharashtra",
+  "nextAction": "The official department index yields 35 2026–27 PDF links; every observed department-book path (35/35) returned HTTP 404. Seek corrected current PDF paths through the official budget system or alternate government-hosted publication, then obtain project/payment registers.",
+  "sources": [
+    {
+      "id": "cag-monthly-27",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Maharashtra monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=79"
+    },
+    {
+      "id": "mh-budget-programme",
+      "kind": "budget_index",
+      "label": "Programme Budget 2026–27 Part 1",
+      "url": "https://finance.maharashtra.gov.in/en/document-category/program-budget-2026-27-part-1/",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "mh-rural-budget",
+      "kind": "budget_index",
+      "label": "Rural Development Budget 2026–27 (URL contains older year; inspect original)",
+      "url": "https://rdd.maharashtra.gov.in/en/publication/budget-year-2025-2026-2/",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "mh-performance-2025",
+      "kind": "budget_index",
+      "label": "Performance Budget 2025–26",
+      "url": "https://finance.maharashtra.gov.in/en/performance-budget-2/",
+      "years": [
+        "2025-2026"
+      ],
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "mh-monthly-civil",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Maharashtra monthly civil accounts",
+      "url": "https://cag.gov.in/ae/mumbai/en/ae-state-accounts?cat=792"
+    },
+    {
+      "id": "state-procurement-27",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://mahatenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "maharashtra-department-books-observed-2026",
+      "kind": "budget_index",
+      "label": "Observed official departmentwise detailed expenditure budget books; verify fiscal edition on each original",
+      "url": "https://beams.mahakosh.gov.in/Beams5/BudgetMVC/MISRPT/dept.html",
+      "contextUrl": "https://datalibertarian.in/sources",
+      "maxLinkedReports": 20,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "linkedReportOffset": 20
+    },
+    {
+      "id": "mh-gender-child-observed-2026",
+      "kind": "budget_index",
+      "label": "Official FY2026–27 gender and child budget source; subset and overlap review required",
+      "url": "https://finance.maharashtra.gov.in/en/publication/gender-budget-statement-and-child-budget-statement-2026-2027/",
+      "maxLinkedReports": 1,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

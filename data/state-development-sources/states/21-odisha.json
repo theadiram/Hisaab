@@ -1,0 +1,34 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "21",
+  "name": "Odisha",
+  "nextAction": "All 68 observed budget-index PDF links attempted; extract scanned FY2025–26/scheme demand books with visual checks, preserve gender/child/department overlap and the ceiling rounding discrepancy.",
+  "sources": [
+    {
+      "id": "cag-monthly-21",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Odisha monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=84"
+    },
+    {
+      "id": "odisha-budget-index",
+      "kind": "budget_index",
+      "label": "Odisha Finance budget editions and departmental outcome budgets",
+      "url": "https://finance.odisha.gov.in/en/publication/finance-budget",
+      "maxLinkedReports": 20,
+      "linkedReportOffset": 60
+    },
+    {
+      "id": "odisha-budget-speech-2026",
+      "kind": "budget_context",
+      "label": "Budget Speech English Part II; inspect original edition versus URL upload date",
+      "url": "https://finance.odisha.gov.in/sites/default/files/2025-08/04-BUDGET_SPEECH_ENGLISH-PART-2.pdf"
+    },
+    {
+      "id": "odisha-allotment-orders",
+      "kind": "departmental_allotment_context",
+      "label": "Budget expenditure-control and reconciliation orders",
+      "url": "https://finance.odisha.gov.in/en/notification/budget-and-expenditure-control"
+    }
+  ]
+}
