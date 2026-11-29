@@ -1,0 +1,51 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "12",
+  "name": "Arunachal Pradesh",
+  "nextAction": "Review wrapped bilingual heads and blank charge/capital cells; expand schemes and link actual expenditure to official project IDs.",
+  "sources": [
+    {
+      "id": "arunachal-afs-2026",
+      "kind": "budget",
+      "label": "Annual Financial Statement 2026–27; publisher authenticity and units review",
+      "url": "https://arunachalbudget.in/docs/AFS-2026-27.pdf"
+    },
+    {
+      "id": "arunachal-budget-glance",
+      "kind": "budget",
+      "label": "Budget at a Glance; filename and internal year headings need comparison",
+      "url": "https://www.arunachalbudget.in/docs/glance.pdf"
+    },
+    {
+      "id": "arunachal-nhidcl",
+      "kind": "projects_contractors_progress",
+      "label": "NHIDCL Arunachal project status, cost, dates and contractors",
+      "url": "https://www.nhidcl.com/en/current-status/arunachal-pradesh"
+    },
+    {
+      "id": "arunachal-ipr-tenders",
+      "kind": "departmental_procurement",
+      "label": "Official classroom, health and road tender notices",
+      "url": "https://www.arunachalipr.gov.in/tenders"
+    },
+    {
+      "id": "arunachal-budget-2025-index",
+      "kind": "budget_index",
+      "label": "Economics and Statistics official budget-in-brief publications",
+      "url": "https://ecostatistics.arunachal.gov.in/state_publication.php"
+    },
+    {
+      "id": "cag-monthly-12",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Arunachal Pradesh monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=65"
+    },
+    {
+      "id": "state-procurement-12",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://arunachaltenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

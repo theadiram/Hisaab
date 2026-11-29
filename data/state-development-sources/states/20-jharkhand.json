@@ -1,0 +1,46 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "20",
+  "name": "Jharkhand",
+  "nextAction": "Review Jharkhand June monthly accounts, now unit-confirmed from explicitly cross-referenced trend pages, as provisional broad expenditure. Add the reported-expense candidates only as cumulative categories, then obtain detailed major-head actuals and project-linked bills; budget labels and scheme/payment links remain incomplete.",
+  "sources": [
+    {
+      "id": "jharkhand-budget-index",
+      "kind": "budget_index",
+      "label": "Official Budget Books 2026–27",
+      "url": "https://finance.jharkhand.gov.in/budget2026.aspx",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "jharkhand-budget-glance",
+      "kind": "budget",
+      "label": "Budget at a Glance 2026–27",
+      "url": "https://finance.jharkhand.gov.in/pdf/Budget_2026_27/Budget_Budget_at_a_Glance.pdf"
+    },
+    {
+      "id": "jharkhand-budget-summary",
+      "kind": "budget",
+      "label": "Budget Summary 2026–27",
+      "url": "https://finance.jharkhand.gov.in/pdf/Budget_2026_27/Budget_Saar.pdf"
+    },
+    {
+      "id": "jharkhand-expenditure",
+      "kind": "reported_expenditure",
+      "label": "TreasuryMIS Budget Allotment Expenditure public report",
+      "url": "https://jkuber.jharkhand.gov.in/treasurymis/rptBudAlloExp.aspx"
+    },
+    {
+      "id": "cag-monthly-20",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Jharkhand monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=75"
+    },
+    {
+      "id": "state-procurement-20",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://jharkhandtenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

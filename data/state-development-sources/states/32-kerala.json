@@ -1,0 +1,44 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "32",
+  "name": "Kerala",
+  "nextAction": "Reconcile revised and original budget/plan editions and parent/child overlaps; extract named schemes and project accounts.",
+  "sources": [
+    {
+      "id": "cag-monthly-32",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Kerala monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=77"
+    },
+    {
+      "id": "kerala-budget-index",
+      "kind": "budget_index",
+      "label": "Kerala budget portal current and previous editions",
+      "url": "https://www.budget.kerala.gov.in/",
+      "maxLinkedReports": 20,
+      "linkedReportOffset": 20
+    },
+    {
+      "id": "kerala-budget-speech",
+      "kind": "budget_context",
+      "label": "Finance Department Budget Speech 2026–27; check later revised edition",
+      "url": "https://www.finance.kerala.gov.in/includeWeb/fileViewer.jsp?dId=d6wd6wa9zh2sg3t"
+    },
+    {
+      "id": "kerala-afs-2025",
+      "kind": "budget",
+      "label": "Annual Financial Statement 2025–26",
+      "url": "https://www.budget.kerala.gov.in/keralabudgetdoc/2025_26/AFS.pdf",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "state-procurement-32",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://etenders.kerala.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

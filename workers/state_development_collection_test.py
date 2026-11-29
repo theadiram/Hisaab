@@ -52,6 +52,125 @@ from state_development_remaining_tables import meghalaya_current_heads, gujarat_
 
 
 class StateEvidenceRules(unittest.TestCase):
+    def write_registry_fixture(self, directory):
+        root = Path(directory)
+        states_folder = root / "states"
+        states_folder.mkdir(parents=True)
+        references = []
+        for code, name in collection.STATES:
+            relative = f"states/{code}.json"
+            references.append({"code": code, "name": name, "path": relative})
+            state = {
+                "version": "state-development-state-sources/1",
+                "code": code,
+                "name": name,
+                "nextAction": f"Review {name}",
+                "sources": [],
+            }
+            if code == "36":
+                state["sources"] = [
+                    {
+                        "id": "telangana-statewide",
+                        "kind": "budget_index",
+                        "url": "https://example.invalid/telangana",
+                    }
+                ]
+                state["sourceFiles"] = ["36-groups/hyderabad.json"]
+                group = states_folder / "36-groups/hyderabad.json"
+                group.parent.mkdir(parents=True)
+                group.write_text(
+                    json.dumps(
+                        {
+                            "version": "state-development-source-group/1",
+                            "stateCode": "36",
+                            "scope": {
+                                "type": "district",
+                                "name": "Hyderabad",
+                                "areaId": "hyderabad-district",
+                            },
+                            "sources": [
+                                {
+                                    "id": "hyderabad-project",
+                                    "kind": "district_project_land_acquisition_notice",
+                                    "url": "https://example.invalid/hyderabad",
+                                }
+                            ],
+                        }
+                    )
+                )
+            (root / relative).write_text(json.dumps(state))
+        (root / "index.json").write_text(
+            json.dumps(
+                {
+                    "version": collection.VERSION,
+                    "financialYears": ["2025-2026", "2026-2027"],
+                    "collectionOrder": "owner_28_states",
+                    "sourceStatus": "review_required",
+                    "states": references,
+                }
+            )
+        )
+        return root
+
+    def test_hierarchical_source_registry_preserves_flat_collector_contract(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = self.write_registry_fixture(directory)
+            plan = collection.load_source_registry(root / "index.json")
+        self.assertEqual(len(plan["states"]), 28)
+        telangana = next(state for state in plan["states"] if state["code"] == "36")
+        self.assertEqual(
+            [source["id"] for source in telangana["sources"]],
+            ["telangana-statewide", "hyderabad-project"],
+        )
+        self.assertEqual(plan["collectionOrder"], "owner_28_states")
+
+    def test_source_registry_rejects_duplicate_ids_and_escaping_group_paths(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = self.write_registry_fixture(directory)
+            group_path = root / "states/36-groups/hyderabad.json"
+            group = json.loads(group_path.read_text())
+            group["sources"][0]["id"] = "telangana-statewide"
+            group_path.write_text(json.dumps(group))
+            with self.assertRaisesRegex(ValueError, "Duplicate source id"):
+                collection.load_source_registry(root / "index.json")
+
+            state_path = root / "states/36.json"
+            state = json.loads(state_path.read_text())
+            state["sourceFiles"] = ["../outside.json"]
+            state_path.write_text(json.dumps(state))
+            with self.assertRaisesRegex(ValueError, "escapes its registry directory"):
+                collection.load_source_registry(root / "index.json")
+
+    def test_private_flat_plan_override_remains_supported(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            plan = {
+                "version": collection.VERSION,
+                "states": [{"code": "36", "name": "Telangana", "sources": []}],
+            }
+            (base / "plan.json").write_text(json.dumps(plan))
+            with patch.object(collection, "BASE", base):
+                self.assertEqual(collection.read_plan(), plan)
+
+    def test_checked_in_source_hierarchy_loads_state_and_group_sources(self):
+        plan = collection.load_source_registry()
+        self.assertEqual(len(plan["states"]), 28)
+        telangana = next(state for state in plan["states"] if state["code"] == "36")
+        source_ids = [source["id"] for source in telangana["sources"]]
+        for source_id in (
+            "telangana-budget-2026",
+            "hmda-audited-financials-2025-26",
+            "hyderabad-district-sh01-land-acquisition-2026",
+            "rangareddy-thimmaipally-industrial-park-form-c-2026",
+            "medchal-madharam-industrial-park-form-c-2024",
+            "telangana-ifmis-context",
+        ):
+            self.assertIn(source_id, source_ids)
+        self.assertLess(
+            source_ids.index("telangana-budget-2026"),
+            source_ids.index("telangana-ifmis-context"),
+        )
+
     def test_source_timeouts_are_bounded_and_connect_does_not_exceed_total(self):
         self.assertEqual(source_timeouts({}), (35, 12))
         self.assertEqual(

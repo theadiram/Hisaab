@@ -1,0 +1,73 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "28",
+  "name": "Andhra Pradesh",
+  "nextAction": "Review 9,108 extracted programme/subhead fiscal entries and incomplete English/accounting-path labels; retain printed sector rounding discrepancy; obtain dated official project/bill allocations.",
+  "sources": [
+    {
+      "id": "ap-budget-2026-index",
+      "kind": "budget_index",
+      "label": "AP Finance Budget 2026–27 index; stale dashboard values retained separately",
+      "url": "https://apfinance.gov.in/...Bud@et26-27/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "maxLinkedReports": 20,
+      "linkedReportOffset": 20
+    },
+    {
+      "id": "ap-budget-2026-glance",
+      "kind": "budget",
+      "label": "AP Budget at a Glance 2026–27 with 2025–26 estimates",
+      "url": "https://apfinance.gov.in/...Bud@et26-27/documents/Volume-VI.pdf",
+      "contextUrl": "https://apfinance.gov.in/...Bud@et26-27/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "ap-supplementary-2025",
+      "kind": "supplementary_budget",
+      "label": "AP Supplementary estimates 2025–26",
+      "url": "https://apfinance.gov.in/images/Suppl2025-26Book.pdf",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "ap-crda-tenders-awards",
+      "kind": "projects_tenders_awards",
+      "label": "APCRDA notices and successful bidders; award-year attribution requires review",
+      "url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "ap-health-equipment",
+      "kind": "departmental_procurement",
+      "label": "APMSIDC equipment tenders and notices",
+      "url": "https://www.apmsidc.ap.nic.in/wingshtml/equipmentwing.html",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "cag-monthly-28",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Andhra Pradesh monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=64"
+    },
+    {
+      "id": "state-procurement-28",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://tender.apeprocurement.gov.in/",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

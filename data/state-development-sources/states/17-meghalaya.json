@@ -1,0 +1,47 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "17",
+  "name": "Meghalaya",
+  "nextAction": "Review current named heads and directly anchored voted/charged children; no unfunded parent or unanchored continuation is counted. Reconcile earlier scheme-channel overlaps and scanned monthly actuals.",
+  "sources": [
+    {
+      "id": "cag-monthly-17",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Meghalaya monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=81"
+    },
+    {
+      "id": "meghalaya-budget-2026",
+      "kind": "budget_context",
+      "label": "Meghalaya official Budget Speech 2026–27",
+      "url": "https://megfinance.gov.in/budget_documents/2026-2027/others/budget_speech.pdf"
+    },
+    {
+      "id": "meghalaya-budget-2025",
+      "kind": "budget",
+      "label": "Meghalaya budget memorandum 2025–26; inspect printed fiscal columns",
+      "url": "https://megfinance.gov.in/budget_documents/2025-2026/others/memorandum.pdf",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "state-procurement-17",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://meghalayatenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "meghalaya-afs-observed-2026",
+      "kind": "budget",
+      "label": "Official annual financial statement FY2026–27; verify unit and expenditure headings",
+      "url": "https://megfinance.gov.in/budget_documents/2026-2027/others/financial_statement.pdf",
+      "contextUrl": "https://datalibertarian.in/sources",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

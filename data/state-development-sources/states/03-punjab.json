@@ -1,0 +1,38 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "3",
+  "name": "Punjab",
+  "nextAction": "Expand recovered AFS heads into detailed grants/programmes; review wrapped/missing labels and obtain actual expenditure/project registers.",
+  "sources": [
+    {
+      "id": "cag-monthly-3",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Punjab monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=85"
+    },
+    {
+      "id": "punjab-budget-index",
+      "kind": "budget_index",
+      "label": "Punjab official state budget portal",
+      "url": "https://finance.punjab.gov.in/state-budget"
+    },
+    {
+      "id": "state-procurement-3",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://eproc.punjab.gov.in/",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "punjab-afs-observed-2026",
+      "url": "https://finance.punjab.gov.in/uploads/3b52d7c4-e9f3-44fc-acf1-e02255025854_Annual%20Financial%20Statement%20FY%202026-27.pdf",
+      "kind": "budget",
+      "label": "Observed official FY2026–27 financial publication; inspect original edition and units",
+      "contextUrl": "https://datalibertarian.in/sources",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

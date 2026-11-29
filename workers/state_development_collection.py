@@ -17,40 +17,17 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, quote
 
+from state_development_source_registry import (
+    STATES,
+    VERSION,
+    load_source_registry,
+    read_json_object,
+    validate_flat_plan,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "data/acquisition/state-development"
 YEARS = ["2025-2026", "2026-2027"]
-STATES = [
-    ("28", "Andhra Pradesh"),
-    ("12", "Arunachal Pradesh"),
-    ("18", "Assam"),
-    ("10", "Bihar"),
-    ("22", "Chhattisgarh"),
-    ("30", "Goa"),
-    ("24", "Gujarat"),
-    ("6", "Haryana"),
-    ("2", "Himachal Pradesh"),
-    ("20", "Jharkhand"),
-    ("29", "Karnataka"),
-    ("32", "Kerala"),
-    ("23", "Madhya Pradesh"),
-    ("27", "Maharashtra"),
-    ("14", "Manipur"),
-    ("17", "Meghalaya"),
-    ("15", "Mizoram"),
-    ("13", "Nagaland"),
-    ("21", "Odisha"),
-    ("3", "Punjab"),
-    ("8", "Rajasthan"),
-    ("11", "Sikkim"),
-    ("33", "Tamil Nadu"),
-    ("36", "Telangana"),
-    ("16", "Tripura"),
-    ("9", "Uttar Pradesh"),
-    ("5", "Uttarakhand"),
-    ("19", "West Bengal"),
-]
-VERSION = "state-development-evidence/1"
 
 
 def now():
@@ -75,9 +52,9 @@ def write(path, value):
 
 def read_plan():
     private = BASE / "plan.json"
-    return json.loads(
-        (private if private.exists() else ROOT / "data/state-development-sources.json").read_text()
-    )
+    if private.exists():
+        return validate_flat_plan(read_json_object(private, "private source plan"))
+    return load_source_registry()
 
 
 class DocumentHTML(HTMLParser):

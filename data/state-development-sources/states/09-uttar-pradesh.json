@@ -1,0 +1,33 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "9",
+  "name": "Uttar Pradesh",
+  "nextAction": "Expand beyond gross/net statewide object summaries into grant/programme heads; review Hindi labels and preserve maintenance exclusions.",
+  "sources": [
+    {
+      "id": "cag-monthly-9",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Uttar Pradesh monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=90"
+    },
+    {
+      "id": "up-budget-index",
+      "kind": "budget_index",
+      "label": "Official UP budget current-year volumes",
+      "url": "https://budget.up.nic.in/"
+    },
+    {
+      "id": "up-demands-2026",
+      "kind": "budget",
+      "label": "2026–27 grant-wise expenditure demands",
+      "url": "https://budget.up.nic.in/khand2part2/khand2part2_2026_2027.pdf"
+    },
+    {
+      "id": "state-procurement-9",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://etender.up.nic.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}
