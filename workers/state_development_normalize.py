@@ -870,6 +870,130 @@ def medchal_malkajgiri_district_land_acquisition_projects(doc, extraction):
     ]
 
 
+def vikarabad_district_land_acquisition_projects(doc, extraction):
+    """Project headers only; affected-party and compensation schedules stay private."""
+    editions = {
+        "vikarabad-kp-laxmidevipalli-reservoir-gazette-2026": {
+            "sha256": "e75cd25f851775290b0ce63b9eb0a20979a3209712bfce2d30292cd46091cf8c",
+            "financialYear": "2026-2027",
+            "title": "K.P. Laxmidevipalli Balancing Reservoir under the Palamuru-Rangareddy Lift Irrigation Scheme",
+            "sourceProjectId": "PRLIS K.P. Laxmidevipalli Balancing Reservoir",
+            "officialIds": ["Gazette VKB-291/2026", "PRLIS"],
+            "purpose": "irrigation",
+            "stage": "land_acquisition_project_notice",
+            "stageDate": "2026-11-23",
+            "stageDateBasis": "district_notice_start_date",
+            "publishingAuthority": "District Collector, Vikarabad",
+            "mandals": ["Pargi"],
+            "villages": ["Syedpally"],
+            "sourceExtent": "Ac.853.24 Gts (more or less)",
+            "pageCount": 1,
+            "requiredTokens": [
+                "Gazette No. VKB-291 /2026",
+                "Ac- 853.24 Gts (more or less)",
+                "SYEDPALLY Village,Pargi Mandal",
+                "K.P. Laxmidevipalli",
+                "Palamuru- Rangareddy",
+            ],
+            "sourceCaveat": "The collected official PDF is a project-header wrapper linking to a separate gazette; it does not by itself establish a more specific statutory acquisition stage.",
+        },
+        "vikarabad-additional-rob-section-21-notice-2026": {
+            "sha256": "c9f5e1b11cfc97c4a277f96f475fbe504575f90b027e081415e51d661c371f23",
+            "financialYear": "2026-2027",
+            "title": "Additional railway overbridge and improvements to the existing ROB in Vikarabad town",
+            "sourceProjectId": "Vikarabad additional ROB and existing ROB improvements",
+            "officialIds": ["B/1557/2024", "Gazette VKB-04/2025", "Gazette VKB-44/2026"],
+            "purpose": "transport",
+            "stage": "land_acquisition_section_21_claims_notice",
+            "stageDate": "2026-10-30",
+            "stageDateBasis": "printed_notice_date",
+            "publishingAuthority": "Land Acquisition Officer and Revenue Divisional Officer, Vikarabad",
+            "mandals": ["Vikarabad"],
+            "villages": ["Yennepally", "Vikarabad", "Gangaram"],
+            "sourceExtent": "Land in Yennepally, Vikarabad and Gangaram villages; aggregate extent is not stated in the project header",
+            "pageCount": 2,
+            "requiredTokens": [],
+            "sourceCaveat": "The source is image-only in the repository extractor; its identity is bounded by the official district context page and pinned PDF hash.",
+        },
+        "vikarabad-eerlapally-right-main-canal-form-vi-2026": {
+            "sha256": "aa87ee7543ab081ec5544a6602506de4745a139c5085eb2b2d162d9ec431e5a8",
+            "financialYear": "2026-2027",
+            "title": "Eerlapally Right Main Canal under the Makthal-Narayanpet-Kodangal Lift Irrigation Scheme",
+            "sourceProjectId": "MNK Lift Irrigation Scheme Eerlapally Right Main Canal",
+            "officialIds": ["Gazette VKB-118/2026", "G/1478/2026"],
+            "purpose": "irrigation",
+            "stage": "preliminary_land_acquisition_notification",
+            "stageDate": "2026-08-17",
+            "stageDateBasis": "district_form_register_date",
+            "publishingAuthority": "District Collector, Vikarabad",
+            "mandals": ["Doulthabad"],
+            "villages": ["Eerlapally"],
+            "sourceExtent": "Ac.20.12 Gts",
+            "pageCount": 7,
+            "requiredTokens": [
+                "FORM-VI",
+                "Ac. 20.12 gts.",
+                "Eerlapally Village & Doulthabad Mandal",
+                "Eerlapally Right Main Canal",
+                "Makthal-Narayanpet-Kodangal Lift",
+            ],
+            "sourceCaveat": None,
+        },
+    }
+    edition = editions.get(doc["sourceId"])
+    if not edition:
+        return []
+    if doc["stateCode"] != "36" or doc["sha256"] != edition["sha256"]:
+        raise ValueError("Vikarabad District project-notice source edition changed")
+    pages = extraction.get("pages", [])
+    if len(pages) != edition["pageCount"]:
+        raise ValueError("Vikarabad District project-notice page count changed")
+    first_page = " ".join(row["text"] for row in pages[0].get("lines", []))
+    if any(token not in first_page for token in edition["requiredTokens"]):
+        raise ValueError("Vikarabad District project header changed")
+    if not edition["requiredTokens"] and first_page:
+        raise ValueError("Vikarabad scanned project notice extraction basis changed")
+    if doc.get("publicationDate") != edition["stageDate"]:
+        raise ValueError("Vikarabad District project notice date changed")
+    caveat = f" {edition['sourceCaveat']}" if edition["sourceCaveat"] else ""
+    return [
+        {
+            "id": f"{doc['sha256']}:p1:project-header",
+            "stateCode": "36",
+            "financialYear": edition["financialYear"],
+            "district": "Vikarabad",
+            "districtAreaId": "vikarabad-district",
+            "title": edition["title"],
+            "sourceProjectId": edition["sourceProjectId"],
+            "officialIds": edition["officialIds"],
+            "projectIdBasis": "official_gazette_or_notice_identifiers",
+            "purpose": edition["purpose"],
+            "stage": edition["stage"],
+            "stageDate": edition["stageDate"],
+            "stageDateBasis": edition["stageDateBasis"],
+            "publishingAuthority": edition["publishingAuthority"],
+            "mandals": edition["mandals"],
+            "villages": edition["villages"],
+            "sourceExtent": edition["sourceExtent"],
+            "location": None,
+            "locationPrecision": "district",
+            "projectCostRupees": None,
+            "contractAmountRupees": None,
+            "paymentAmountRupees": None,
+            "completionDate": None,
+            "sourceDocumentContainsAffectedPartyRecords": True,
+            "reviewStatus": "awaiting_review",
+            "publicationApproved": False,
+            "source": reference(
+                doc,
+                "Original PDF project header and official notice identifiers only; affected-party, parcel and compensation schedules deliberately excluded",
+            ),
+            "notes": "The official district record establishes project identity, named district geography and a land-acquisition-stage record only. It does not establish financial sanction, total project cost, contract award, expenditure, payment, progress, completion or a precise map point. Detailed originals and linked gazettes may contain affected-party, parcel or compensation records and must remain private; none are normalized."
+            + caveat,
+        }
+    ]
+
+
 def assam_sector_expenditure(doc, extraction):
     facts = []
     account = None
@@ -1439,6 +1563,7 @@ def main():
             projects += hyderabad_district_land_acquisition_projects(doc, extraction)
             projects += rangareddy_district_land_acquisition_projects(doc, extraction)
             projects += medchal_malkajgiri_district_land_acquisition_projects(doc, extraction)
+            projects += vikarabad_district_land_acquisition_projects(doc, extraction)
             facts += additional_budget_records(doc, extraction)
             facts += remaining_budget_records(doc, extraction)
             facts += ap_programmes(doc, extraction)

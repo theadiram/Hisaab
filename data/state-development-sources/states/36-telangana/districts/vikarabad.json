@@ -1,0 +1,54 @@
+{
+  "version": "state-development-source-group/1",
+  "stateCode": "36",
+  "scope": {
+    "type": "district",
+    "name": "Vikarabad",
+    "areaId": "vikarabad-district"
+  },
+  "sources": [
+    {
+      "id": "vikarabad-kp-laxmidevipalli-reservoir-gazette-2026",
+      "kind": "district_project_land_acquisition_notice_sensitive",
+      "label": "Vikarabad Gazette VKB-291/2026 project notice for the K.P. Laxmidevipalli Balancing Reservoir",
+      "url": "https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/11/17954158642772.pdf",
+      "contextUrl": "https://vikarabad.telangana.gov.in/notice_category/announcements/",
+      "publishingAuthority": "District Collector, Vikarabad",
+      "publicationDate": "2026-11-23",
+      "handlingNote": "Official project-header wrapper links to a detailed gazette; preserve linked affected-party records privately and normalize project header evidence only.",
+      "years": [
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "vikarabad-additional-rob-section-21-notice-2026",
+      "kind": "district_project_land_acquisition_notice_sensitive",
+      "label": "Vikarabad Section 21 notice for the additional railway overbridge and existing ROB improvements",
+      "url": "https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/11/17949868083829.pdf",
+      "contextUrl": "https://vikarabad.telangana.gov.in/notice_category/announcements/",
+      "publishingAuthority": "Land Acquisition Officer and Revenue Divisional Officer, Vikarabad",
+      "publicationDate": "2026-10-30",
+      "maxDownloadSeconds": 180,
+      "connectTimeoutSeconds": 20,
+      "handlingNote": "Contains affected-party and compensation-claim records; preserve privately and normalize project header evidence only.",
+      "years": [
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "vikarabad-eerlapally-right-main-canal-form-vi-2026",
+      "kind": "district_project_land_acquisition_notice_sensitive",
+      "label": "Vikarabad Form VI notice for the Eerlapally Right Main Canal under the Makthal-Narayanpet-Kodangal Lift Irrigation Scheme",
+      "url": "https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/08/17870500294460.pdf",
+      "contextUrl": "https://vikarabad.telangana.gov.in/form-category/citizen/page/2/",
+      "publishingAuthority": "District Collector, Vikarabad",
+      "publicationDate": "2026-08-17",
+      "maxDownloadSeconds": 180,
+      "connectTimeoutSeconds": 20,
+      "handlingNote": "Contains affected-party records; preserve privately and normalize project header evidence only.",
+      "years": [
+        "2026-2027"
+      ]
+    }
+  ]
+}

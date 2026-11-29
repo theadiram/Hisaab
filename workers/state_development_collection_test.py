@@ -19,6 +19,7 @@ from state_development_normalize import (
     hyderabad_district_land_acquisition_projects,
     rangareddy_district_land_acquisition_projects,
     medchal_malkajgiri_district_land_acquisition_projects,
+    vikarabad_district_land_acquisition_projects,
     monthly_budget_context,
 )
 from state_development_budget_tables import (
@@ -1773,6 +1774,57 @@ class StateEvidenceRules(unittest.TestCase):
         self.assertTrue(all(not record["publicationApproved"] for record in records))
         self.assertIn("source-format conflict retained", records[2]["sourceExtent"])
         self.assertIn("conflict is retained for review", records[2]["notes"])
+
+    def test_vikarabad_notices_extract_only_project_headers(self):
+        editions = [
+            (
+                "vikarabad-kp-laxmidevipalli-reservoir-gazette-2026",
+                "e75cd25f851775290b0ce63b9eb0a20979a3209712bfce2d30292cd46091cf8c",
+                "2026-11-23",
+                1,
+                "Gazette No. VKB-291 /2026 Ac- 853.24 Gts (more or less) SYEDPALLY Village,Pargi Mandal K.P. Laxmidevipalli Palamuru- Rangareddy",
+            ),
+            (
+                "vikarabad-additional-rob-section-21-notice-2026",
+                "c9f5e1b11cfc97c4a277f96f475fbe504575f90b027e081415e51d661c371f23",
+                "2026-10-30",
+                2,
+                "",
+            ),
+            (
+                "vikarabad-eerlapally-right-main-canal-form-vi-2026",
+                "aa87ee7543ab081ec5544a6602506de4745a139c5085eb2b2d162d9ec431e5a8",
+                "2026-08-17",
+                7,
+                "FORM-VI Ac. 20.12 gts. Eerlapally Village & Doulthabad Mandal Eerlapally Right Main Canal Makthal-Narayanpet-Kodangal Lift",
+            ),
+        ]
+        records = []
+        for source_id, source_hash, publication_date, page_count, header in editions:
+            doc = {
+                "sourceId": source_id,
+                "stateCode": "36",
+                "sha256": source_hash,
+                "url": "https://cdn.s3waas.gov.in/example.pdf",
+                "retrievedAt": "2026-11-29T00:00:00Z",
+                "publicationDate": publication_date,
+            }
+            extraction = {
+                "pages": [
+                    {"page": page, "lines": [{"line": 1, "text": header}] if page == 1 else []}
+                    for page in range(1, page_count + 1)
+                ]
+            }
+            records += vikarabad_district_land_acquisition_projects(doc, extraction)
+        self.assertEqual(len(records), 3)
+        self.assertEqual({record["district"] for record in records}, {"Vikarabad"})
+        self.assertEqual({record["financialYear"] for record in records}, {"2026-2027"})
+        self.assertEqual({record["purpose"] for record in records}, {"irrigation", "transport"})
+        self.assertTrue(all(record["projectCostRupees"] is None for record in records))
+        self.assertTrue(all(record["paymentAmountRupees"] is None for record in records))
+        self.assertTrue(all(not record["publicationApproved"] for record in records))
+        self.assertIn("project-header wrapper", records[0]["notes"])
+        self.assertIn("image-only", records[1]["notes"])
 
 
 if __name__ == "__main__":
