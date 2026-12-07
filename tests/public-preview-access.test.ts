@@ -23,3 +23,10 @@ it('opens only published browsing routes in the read-only preview', () => {
   for (const method of ['POST', 'PUT', 'DELETE', 'PATCH'])
     expect(publicPreviewRead('/api/v1/works', method)).toBe(false);
 });
+
+it('allows reading creator details without opening writes or nested routes', () => {
+  expect(publicPreviewRead('/about', 'GET')).toBe(true);
+  expect(publicPreviewRead('/about', 'HEAD')).toBe(true);
+  expect(publicPreviewRead('/about', 'POST')).toBe(false);
+  expect(publicPreviewRead('/about/private', 'GET')).toBe(false);
+});
