@@ -85,6 +85,11 @@ export function PublicPreviewGate({
             <button ref={enter} type="button" className={styles.enter} onClick={acknowledge}>
               I understand — explore Hisaab <span aria-hidden="true">→</span>
             </button>
+            <p style={{ margin: '18px 0 0', textAlign: 'center', fontSize: 13 }}>
+              <a href="/about" style={{ color: 'inherit', textUnderlineOffset: 4 }}>
+                About the creator
+              </a>
+            </p>
           </section>
         </div>
       )}
