@@ -1,0 +1,41 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "19",
+  "name": "West Bengal",
+  "nextAction": "Confirm interim/original/revised budget editions and acquire remaining scheme tables; reconcile department and head overlaps.",
+  "sources": [
+    {
+      "id": "cag-monthly-19",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG West Bengal monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=92"
+    },
+    {
+      "id": "wb-budget-index",
+      "kind": "budget_index",
+      "label": "Official WB budget publications and department demands 2026–27",
+      "url": "https://finance.wb.gov.in/Fin_New/Pages/Budget_Publication.aspx",
+      "maxLinkedReports": 20,
+      "linkedReportOffset": 20
+    },
+    {
+      "id": "wb-budget-afs",
+      "kind": "budget",
+      "label": "2026 Civil Budget Estimate; interim/regular edition attribution pending",
+      "url": "https://finance.wb.gov.in/writereaddata/Budget_Publication/2026_bp1-1_I.pdf"
+    },
+    {
+      "id": "wb-finance-orders",
+      "kind": "departmental_allotment_context",
+      "label": "Official releases and procurement orders with issue dates",
+      "url": "https://finance.wb.gov.in/Fin_New/Pages/Publication.aspx"
+    },
+    {
+      "id": "state-procurement-19",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://wbtenders.gov.in/",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

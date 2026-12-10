@@ -1,0 +1,49 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "22",
+  "name": "Chhattisgarh",
+  "nextAction": "Review extracted revenue/capital AFS heads from both editions; translate preserved legacy-font Hindi labels; detailed demands/programmes and actual project spending remain incomplete.",
+  "sources": [
+    {
+      "id": "cg-budget-2026",
+      "kind": "budget_index",
+      "label": "Main Budget 2026–27 with sector/development heads",
+      "url": "https://finance.cg.gov.in/budget_doc/main_budget.asp?year1=2026",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "cg-budget-2025",
+      "kind": "budget_index",
+      "label": "Main Budget 2025–26",
+      "url": "https://finance.cg.gov.in/budget_doc/main_budget.asp?year1=2025",
+      "years": [
+        "2025-2026"
+      ],
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "cg-monthly",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Chhattisgarh monthly actuals",
+      "url": "https://cag.gov.in/ae/chhattisgarh/en/state-accounts-report?defuat_account_report_type=360"
+    },
+    {
+      "id": "cg-pwd-road",
+      "kind": "departmental_procurement",
+      "label": "PWD road tender estimates in lakh",
+      "url": "https://pwd.cg.nic.in/TenderNIT/NitRoad.aspx"
+    },
+    {
+      "id": "cg-pwd-building",
+      "kind": "departmental_procurement",
+      "label": "PWD building tender estimates in lakh",
+      "url": "https://www.pwd.cg.nic.in/TenderNIT/NitBuilding.aspx"
+    },
+    {
+      "id": "procurement-current-22",
+      "kind": "procurement_index",
+      "label": "Official Chhattisgarh eProcurement",
+      "url": "https://cgeproc.cgstate.gov.in/"
+    }
+  ]
+}

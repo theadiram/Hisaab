@@ -1,0 +1,44 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "8",
+  "name": "Rajasthan",
+  "nextAction": "Review full outcome-budget scheme/BFC repeats and state/central components; acquire FY2025–26 detailed programmes and expenditure.",
+  "sources": [
+    {
+      "id": "cag-monthly-8",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Rajasthan monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=86"
+    },
+    {
+      "id": "rajasthan-budget-2026",
+      "kind": "budget_context",
+      "label": "Official 2026–27 development-purpose budget features",
+      "url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/pressnoteng2026-27.pdf"
+    },
+    {
+      "id": "rajasthan-outcome-2026",
+      "kind": "programme_budget",
+      "label": "Output Outcome Budget 2026–27",
+      "url": "https://finance.rajasthan.gov.in/docs/budget/statebudget/2026-2027/OUTPUT-OUTCOME-BUDGET-2026-27.pdf"
+    },
+    {
+      "id": "state-procurement-8",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://eproc.rajasthan.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "rajasthan-budget-2026-official-index",
+      "kind": "budget_index",
+      "label": "Official budget books 2026–27, including summaries and works",
+      "url": "https://finance.rajasthan.gov.in/Website/StateBudget2627.aspx",
+      "maxLinkedReports": 8,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

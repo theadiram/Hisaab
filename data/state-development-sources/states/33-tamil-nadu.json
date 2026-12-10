@@ -1,0 +1,78 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "33",
+  "name": "Tamil Nadu",
+  "nextAction": "FY2025–26 statewide AFS recovered and all 42 pages OCR-processed; nine original-page revenue heads transcribed. Review remaining scanned heads and public-works annexure; acquire correct FY2026–27 statewide edition, not a mislabeled index.",
+  "sources": [
+    {
+      "id": "cag-monthly-33",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Tamil Nadu monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=88"
+    },
+    {
+      "id": "tn-budget-index",
+      "kind": "budget_index",
+      "label": "Official Tamil Nadu budget portal; interim/regular 2026 edition review",
+      "url": "https://www.tnbudget.tn.gov.in/"
+    },
+    {
+      "id": "tn-budget-2025",
+      "kind": "budget_context",
+      "label": "Official English Budget Speech 2025–26",
+      "url": "https://www.tnbudget.tn.gov.in/tnweb_files/BS_2025_26_ENG_FINAL.pdf",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "state-procurement-33",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://tntenders.gov.in",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "tn-agriculture-budget-index",
+      "kind": "budget_index",
+      "label": "Official agriculture budget speeches for FY2025–26 and FY2026–27",
+      "url": "https://tnhorticulture.tn.gov.in/budget-speech",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ],
+      "maxLinkedReports": 4
+    },
+    {
+      "id": "tn-home-demand-observed-2026",
+      "url": "https://financedept.tn.gov.in/ta/my-documents/2020/07/DemandBook_22-2.pdf",
+      "kind": "budget",
+      "label": "Observed official FY2026–27 financial publication; inspect original edition and units",
+      "contextUrl": "https://datalibertarian.in/sources",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "tn-treasury-afs-observed-2025",
+      "kind": "budget",
+      "label": "Official treasury AFS PDF, original cover FY2025–26; listing headline is stale",
+      "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_61_AFS.pdf/24401640-c9c8-0d5e-a369-027de49648be?t=1744098768309",
+      "contextUrl": "https://www.karuvoolam.tn.gov.in/ta/web/tnta/budget-publication",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "tn-treasury-works-observed-2025",
+      "kind": "budget",
+      "label": "Official treasury details of public works, fiscal edition must be read from original",
+      "url": "https://www.karuvoolam.tn.gov.in/documents/45087/122920181/Publication_No_58.pdf/a8b356ff-3499-5780-d2bc-9ce01a6a9c47?t=1744098761500",
+      "contextUrl": "https://www.karuvoolam.tn.gov.in/ta/web/tnta/budget-publication",
+      "years": [
+        "2025-2026"
+      ]
+    }
+  ]
+}

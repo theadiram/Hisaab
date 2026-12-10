@@ -1,0 +1,15 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "36",
+  "name": "Telangana",
+  "nextAction": "Retain rounding discrepancies; expand FY2025–26 schemes and check scheme/department/capital overlap and failed source links.",
+  "sourceFiles": [
+    "statewide-budget.json",
+    "agencies/hmda.json",
+    "districts/hyderabad.json",
+    "districts/rangareddy.json",
+    "districts/medchal-malkajgiri.json",
+    "districts/vikarabad.json",
+    "statewide-portals.json"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": "state-development-evidence/1",
+  "financialYears": [
+    "2025-2026",
+    "2026-2027"
+  ],
+  "collectionOrder": "owner_28_states",
+  "sourceStatus": "observed_sources_require_document_and_reuse_review",
+  "states": [
+    {
+      "code": "28",
+      "name": "Andhra Pradesh",
+      "path": "states/28-andhra-pradesh.json"
+    },
+    {
+      "code": "12",
+      "name": "Arunachal Pradesh",
+      "path": "states/12-arunachal-pradesh.json"
+    },
+    {
+      "code": "18",
+      "name": "Assam",
+      "path": "states/18-assam.json"
+    },
+    {
+      "code": "10",
+      "name": "Bihar",
+      "path": "states/10-bihar.json"
+    },
+    {
+      "code": "22",
+      "name": "Chhattisgarh",
+      "path": "states/22-chhattisgarh.json"
+    },
+    {
+      "code": "30",
+      "name": "Goa",
+      "path": "states/30-goa.json"
+    },
+    {
+      "code": "24",
+      "name": "Gujarat",
+      "path": "states/24-gujarat.json"
+    },
+    {
+      "code": "6",
+      "name": "Haryana",
+      "path": "states/06-haryana.json"
+    },
+    {
+      "code": "2",
+      "name": "Himachal Pradesh",
+      "path": "states/02-himachal-pradesh.json"
+    },
+    {
+      "code": "20",
+      "name": "Jharkhand",
+      "path": "states/20-jharkhand.json"
+    },
+    {
+      "code": "29",
+      "name": "Karnataka",
+      "path": "states/29-karnataka.json"
+    },
+    {
+      "code": "32",
+      "name": "Kerala",
+      "path": "states/32-kerala.json"
+    },
+    {
+      "code": "23",
+      "name": "Madhya Pradesh",
+      "path": "states/23-madhya-pradesh.json"
+    },
+    {
+      "code": "27",
+      "name": "Maharashtra",
+      "path": "states/27-maharashtra.json"
+    },
+    {
+      "code": "14",
+      "name": "Manipur",
+      "path": "states/14-manipur.json"
+    },
+    {
+      "code": "17",
+      "name": "Meghalaya",
+      "path": "states/17-meghalaya.json"
+    },
+    {
+      "code": "15",
+      "name": "Mizoram",
+      "path": "states/15-mizoram.json"
+    },
+    {
+      "code": "13",
+      "name": "Nagaland",
+      "path": "states/13-nagaland.json"
+    },
+    {
+      "code": "21",
+      "name": "Odisha",
+      "path": "states/21-odisha.json"
+    },
+    {
+      "code": "3",
+      "name": "Punjab",
+      "path": "states/03-punjab.json"
+    },
+    {
+      "code": "8",
+      "name": "Rajasthan",
+      "path": "states/08-rajasthan.json"
+    },
+    {
+      "code": "11",
+      "name": "Sikkim",
+      "path": "states/11-sikkim.json"
+    },
+    {
+      "code": "33",
+      "name": "Tamil Nadu",
+      "path": "states/33-tamil-nadu.json"
+    },
+    {
+      "code": "36",
+      "name": "Telangana",
+      "path": "states/36-telangana/state.json"
+    },
+    {
+      "code": "16",
+      "name": "Tripura",
+      "path": "states/16-tripura.json"
+    },
+    {
+      "code": "9",
+      "name": "Uttar Pradesh",
+      "path": "states/09-uttar-pradesh.json"
+    },
+    {
+      "code": "5",
+      "name": "Uttarakhand",
+      "path": "states/05-uttarakhand.json"
+    },
+    {
+      "code": "19",
+      "name": "West Bengal",
+      "path": "states/19-west-bengal.json"
+    }
+  ]
+}

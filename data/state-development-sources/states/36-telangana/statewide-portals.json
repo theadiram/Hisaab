@@ -1,0 +1,22 @@
+{
+  "version": "state-development-source-group/1",
+  "stateCode": "36",
+  "scope": {
+    "type": "statewide"
+  },
+  "sources": [
+    {
+      "id": "telangana-ifmis-context",
+      "kind": "portal_access_context",
+      "label": "IFMIS public landing page with official budget link; login records excluded",
+      "url": "https://ifmis.telangana.gov.in/login?module_type=budget-cadre"
+    },
+    {
+      "id": "state-procurement-36",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://eprocurement.telangana.gov.in/",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    }
+  ]
+}

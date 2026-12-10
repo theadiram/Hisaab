@@ -1,0 +1,104 @@
+{
+  "version": "state-development-state-sources/1",
+  "code": "24",
+  "name": "Gujarat",
+  "nextAction": "Review outcome-budget scheme subdivisions, missing merged labels and overlapping budget heads; reconcile with development/department totals.",
+  "sources": [
+    {
+      "id": "gujarat-monthly",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Gujarat monthly expenditure",
+      "url": "https://cag.gov.in/ae/gujarat/en/state-accounts-report?defuat_account_report_type=360"
+    },
+    {
+      "id": "gujarat-legislative-budget",
+      "kind": "budget_index",
+      "label": "Gujarat Legislative Assembly budget documents",
+      "url": "https://www.gujarat.neva.gov.in/Home/MiscellaneousData?menuname=Budget"
+    },
+    {
+      "id": "gujarat-finance",
+      "kind": "budget_index",
+      "label": "Finance Department official portal; current original links require assessment",
+      "url": "https://financedepartment.gujarat.gov.in/"
+    },
+    {
+      "id": "gujarat-cmo-2025",
+      "kind": "budget_context",
+      "label": "Official Gujarat Budget 2025–26 policy summary",
+      "url": "https://cmogujarat.gov.in/en/gujarat-budget-2025-2026",
+      "years": [
+        "2025-2026"
+      ]
+    },
+    {
+      "id": "gujarat-budget-books",
+      "url": "https://financedepartment.gujarat.gov.in/Budget.html",
+      "kind": "budget_index",
+      "label": "Observed official Finance budget publication page"
+    },
+    {
+      "id": "gujarat-budget-brief",
+      "url": "https://financedepartment.gujarat.gov.in/Budget-in-brief.html",
+      "kind": "budget_index",
+      "label": "Observed official Finance budget publication page"
+    },
+    {
+      "id": "state-procurement-24",
+      "kind": "procurement_index",
+      "label": "CPPP-listed procurement source; verify current coverage and portal restrictions",
+      "url": "https://jmc.nprocure.com/asp/home/new_home_tenders.asp",
+      "contextUrl": "https://eprocure.gov.in/cppp/relatedlinks"
+    },
+    {
+      "id": "procurement-current-24",
+      "kind": "procurement_index",
+      "label": "Official Gujarat eProcurement source scope and nProcure link",
+      "url": "https://gil.gujarat.gov.in/eprocurement"
+    },
+    {
+      "id": "gujarat-budget-observed-1",
+      "kind": "budget",
+      "label": "01 – Annual Financial Statement —",
+      "url": "https://financedepartment.gujarat.gov.in/Documents/Bud-Eng_1523_2026-2-18_234.pdf",
+      "contextUrl": "https://deshgujarat.com/2026/02/18/gujarat-budget-2026-27-full-speech-of-finance-minister-kanubhai-desai-and-budget-documents/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "gujarat-budget-observed-2",
+      "kind": "budget",
+      "label": "40 – Budget in Brief (English)",
+      "url": "https://financedepartment.gujarat.gov.in/Documents/Bud-Eng_1565_2026-2-18_688.pdf",
+      "contextUrl": "https://deshgujarat.com/2026/02/18/gujarat-budget-2026-27-full-speech-of-finance-minister-kanubhai-desai-and-budget-documents/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "gujarat-budget-observed-3",
+      "kind": "budget",
+      "label": "42 – Development Programme Pub No – 35 – English",
+      "url": "https://financedepartment.gujarat.gov.in/Documents/Bud-Eng_1567_2026-2-18_526.pdf",
+      "contextUrl": "https://deshgujarat.com/2026/02/18/gujarat-budget-2026-27-full-speech-of-finance-minister-kanubhai-desai-and-budget-documents/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    },
+    {
+      "id": "gujarat-budget-observed-4",
+      "kind": "budget",
+      "label": "Pub No – 56 – Outcome Budget – English",
+      "url": "https://financedepartment.gujarat.gov.in/Documents/Bud-Eng_1596_2026-2-18_626.pdf",
+      "contextUrl": "https://deshgujarat.com/2026/02/18/gujarat-budget-2026-27-full-speech-of-finance-minister-kanubhai-desai-and-budget-documents/",
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}

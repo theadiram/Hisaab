@@ -1,0 +1,37 @@
+{
+  "version": "state-development-source-group/1",
+  "stateCode": "36",
+  "scope": {
+    "type": "statewide"
+  },
+  "sources": [
+    {
+      "id": "cag-monthly-36",
+      "kind": "monthly_expenditure_index",
+      "label": "CAG Telangana monthly expenditure and annual account availability",
+      "url": "https://cag.gov.in/en/state-accounts-report?defuat_state_id=93"
+    },
+    {
+      "id": "telangana-budget-2026",
+      "kind": "budget_index",
+      "label": "Official Telangana Budget 2026–27 departmental volumes",
+      "url": "https://www.telangana.gov.in/budget-2026-2027/",
+      "maxLinkedReports": 20
+    },
+    {
+      "id": "telangana-maud-demand-17-2026",
+      "kind": "budget",
+      "label": "Telangana FY2026–27 Demand XVII: Municipal Administration and Urban Development",
+      "url": "https://www.telangana.gov.in/wp-content/uploads/2026/05/Municipal_Administration__Urban_Development_Department_1773982256_.pdf",
+      "contextUrl": "https://www.telangana.gov.in/budget-2026-2027/",
+      "publishingAuthority": "Government of Telangana, Finance Department",
+      "publicationPeriod": "2026-03",
+      "maxDownloadSeconds": 180,
+      "connectTimeoutSeconds": 20,
+      "years": [
+        "2025-2026",
+        "2026-2027"
+      ]
+    }
+  ]
+}
